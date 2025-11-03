@@ -1,41 +1,52 @@
-# Prerequisites
-*.d
+# Build artifacts
+[Bb]in/
+[Oo]bj/
 
-# Compiled Object files
-*.slo
-*.lo
-*.o
-*.obj
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.rsuser
 
-# Precompiled Headers
-*.gch
-*.pch
+# Rider/JetBrains
+.idea/
+*.sln.iml
 
-# Linker files
-*.ilk
+# NuGet
+packages/
+*.nupkg
+*.snupkg
+.nuget/
 
-# Debugger Files
+# Logs
+*.log
+
+# Coverage
+*.coverage
+*.coveragexml
+coverage/
+
+# ASP.NET
+wwwroot/lib/
+
+# Databases
+*.mdf
+*.ldf
+*.db
+*.sqlite
+*.sqlite3
+app.db
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Tools/env
+.env
+.env.*
+.vscode/
+
+# Debug
 *.pdb
-
-# Compiled Dynamic libraries
-*.so
-*.dylib
-*.dll
-
-# Fortran module files
-*.mod
-*.smod
-
-# Compiled Static libraries
-*.lai
-*.la
-*.a
-*.lib
-
-# Executables
-*.exe
-*.out
-*.app
-
-# debug information files
-*.dwo
+*.mdb
+*.cache
